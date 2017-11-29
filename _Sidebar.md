@@ -1,1 +1,1 @@
-# Cool things with Github <3
+## Cool things with Github
