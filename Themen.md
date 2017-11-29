@@ -1,7 +1,7 @@
 ## Inhalt
-– Github URL Shortener
-– Code verlinken
-– Bilder einfügen
-– Code editieren
-– Kommentare verlinken
-– Checkboxen in issues
+– Github URL Shortener<br>
+– Code verlinken<br>
+– Bilder einfügen<br>
+– Code editieren<br>
+– Kommentare verlinken<br>
+– Checkboxen in issues<br>
