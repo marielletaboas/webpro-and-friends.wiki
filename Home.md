@@ -9,10 +9,12 @@ GitHub ist die Bezeichnung eines Hosting-Dienstes mit dem Schwerpunkt Softwareen
 
 ## Talk-Meisterinnen
 <strong>Stefanie Jegen</strong><br>
-Kundenservice/Projektleiterin, Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch">Web Professionals</a><br>
+Kundenservice/Projektleiterin<br>
+Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch">Web Professionals</a><br>
 <br>
 <strong>Marielle Beusch</strong><br>
-Polygrafin, Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch">Web Professionals</a>
+Polygrafin<br>
+Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch">Web Professionals</a>
 
 ## Themen des Talks<br>
 – #1 Git URL Shortener <br>
