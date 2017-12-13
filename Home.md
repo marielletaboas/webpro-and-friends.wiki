@@ -2,7 +2,7 @@
 
 
 ## Was ist Github<br>
-GitHub GitHub ist die Bezeichnung eines Hosting-Dienstes mit dem Schwerpunkt Softwareentwicklung. Gegründet wurden Plattform und Unternehmen im Jahr 2008, mittlerweile wird GitHub von tausenden Softwareentwicklern weltweit genutzt. Sie können über GitHub an Programmen mitarbeiten oder Teile davon in eigenen Projekten («Forks») weiterverwenden. Die Nutzung von GitHub (https://github.com/) ist kostenlos, der größte Teil der hierüber entwickelten Software steht unter der Open-Source-Lizenz. Das Angebot von GitHub wird zudem um einen kostenpflichtigen und geschützten Entwicklungsbereich erweitert.
+GitHub ist die Bezeichnung eines Hosting-Dienstes mit dem Schwerpunkt Softwareentwicklung. 2008 wurde das Unternehmen gegründet und mittlerweile von tausenden Softwareentwicklern genutzt. Mittels Github können Entwickler an Programmen mitarbeiten oder Teile avon in eigene Projekte, sogenannte Forks, weiterverwenden. Die Nutzung von Github ist kostenlos, der grösste Teil steht unter der Open-Source-Lizenz. Private Repositories sind kostenpflichtig, ansonsten ist Github kostenlos verwendbar.
 
 ## Themen des Talks<br>
 – #1 Git URL Shortener <br>
