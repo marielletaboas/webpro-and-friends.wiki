@@ -7,7 +7,7 @@ GitHub ist die Bezeichnung eines Hosting-Dienstes mit dem Schwerpunkt Softwareen
 ## Motivation
 ...
 
-## Talkmeisterinnen
+## Talk-Meisterinnen
 <strong>Stefanie Jegen</strong><br>
 Kundenservice/Projektleiterin, Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch">Web Professionals</a><br>
 <br>
