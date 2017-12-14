@@ -6,9 +6,7 @@ GitHub ist die Bezeichnung eines Hosting-Dienstes mit dem Schwerpunkt Softwareen
 
 Im Gegensatz zu anderen Dienstleistern zur Verwaltung Open-Source-Software, wie SourceForge, steht auf GitHub nicht das Projekt als Sammlung von Quellcode im Zentrum, sondern der Nutzer mit seinen Quelltext-Datenbanken, den sogenannten Repositories (also Verzeichnissen, die mit Git verwaltet werden). Auch das Erstellen (engl. ‚branch‘) und Zusammenführen (engl. ‚merge‘) von Abspaltungen (engl. ‚forks‘) wird besonders propagiert. Die sog. Forks machen das Mitentwickeln bei fremden Projekten besonders einfach: Um dort einen Beitrag beizusteuern, wird das Repository zunächst abgespalten, dann werden die zu übernehmenden Änderungen hinzugefügt und dem Besitzer des Originals eine Anfrage ("pull request") gestellt, die Änderungen zu übernehmen (alles über die Weboberfläche möglich, teilweise aber auch mit Git selbst realisierbar). Damit wird unter Berücksichtigung der Besonderheiten verteilter Versionskontrollsysteme ein soziales Netzwerk geschaffen, was sich auch in den aus «echten» sozialen Netzwerken bekannten Funktionen «Beobachten» oder «Folgen» zeigt.
 
-Während öffentliche einsehbare Repositories bei GitHub kostenfrei sind, ist das Erstellen privater, also nichtöffentlicher Repositories kostenpflichtig. Außerdem bietet GitHub größeren Unternehmen mit GitHub Enterprise an, eine eigene, abgetrennte GitHub-Installation zu liefern, um die Vorteile des sozialen Programmierens auch bei der unternehmensinternen Softwareentwicklung zu nutzen.[5]
 
-Nachdem das Design von GitHub über Jahre unverändert geblieben war, wurde im Juni 2013 eine neue Oberfläche vorgestellt. In dieser tritt der Quelltext der dort bereitgestellten Software stärker in den Vordergrund.[6] Eine wesentliche Neuerung war eine visualisierte Statistik, welche die verwendeten Programmiersprachen und ihren Anteil am gesamten Projekt darstellt.
 
 ## Motivation
 ...
