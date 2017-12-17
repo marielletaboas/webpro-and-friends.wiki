@@ -29,11 +29,10 @@ Polygrafin, Absolventin Web Frontend Developer – <a target="_blank" href="http
 – [#10 Kommentare verlinken](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2310-Kommentare-verlinken) <br>
 – [#11 Github wiki](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2311-Github-wiki) <br>
 – [#12 Github Pages](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2312-Github-pages) <br>
-– #13 Github wie ein CMS nutzen <br>
-– #14 The «magic» T-Key <br>
-– #15 Octotree
-– #16 Octobox
-– Weiteres
+– [#13 Github wie ein CMS nutzen](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2313-Github-wie-ein-CMS-nutzen) <br>
+– [#14 The «magic» T-Key](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2314-The-%C2%ABmagic%C2%BB-T-key) <br>
+– [#15 Octotree](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2315-Octotree)
+– Weitere Tools
 
 ## Erfahrungen
 ...
