@@ -21,7 +21,7 @@ Polygrafin, Absolventin Web Frontend Developer – <a target="_blank" href="http
 – [#2 Projekte verwalten](https://github.com/mariellebeusch/webpro-and-friends/wiki/%232-Projekte) <br>
 – [#3 Code editieren](https://github.com/mariellebeusch/webpro-and-friends/wiki/%233-Code-editieren) <br>
 – [#4 Code formatieren](https://github.com/mariellebeusch/webpro-and-friends/wiki/%234-Code-formatieren) <br>
-– [#5 Issues mit «magic words» schliessen](https://github.com/mariellebeusch/webpro-and-friends/wiki/%235-Issues-mit-%C2%ABmagic-words%C2%BB-schliessen) <br>
+– [#5 Issues](https://github.com/mariellebeusch/webpro-and-friends/wiki/%235-Issues-mit-%C2%ABmagic-words%C2%BB-schliessen) <br>
 – [#6 Bilder einfügen](https://github.com/mariellebeusch/webpro-and-friends/wiki/%236-Bilder-einf%C3%BCgen) <br>
 – [#7 Code verlinken](https://github.com/mariellebeusch/webpro-and-friends/wiki/%237-Code-verlinken) <br>
 – [#8 Listen innerhalb Projekten](https://github.com/mariellebeusch/webpro-and-friends/wiki/%238-Listen-innerhalb-Projekten) <br>
@@ -29,7 +29,7 @@ Polygrafin, Absolventin Web Frontend Developer – <a target="_blank" href="http
 – [#10 Kommentare verlinken](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2310-Kommentare-verlinken) <br>
 – [#11 Github wiki](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2311-Github-wiki) <br>
 – [#12 Github Pages](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2312-Github-pages) <br>
-– [#13 Github wie ein CMS nutzen](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2313-Github-wie-ein-CMS-nutzen) <br>
+– [#13 Emojis verwenden](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2313-Github-wie-ein-CMS-nutzen) <br>
 – [#14 The «magic» T-Key](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2314-The-%C2%ABmagic%C2%BB-T-key) <br>
 – [#15 Octotree](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2315-Octotree)<br>
 – [Weitere Tools](https://github.com/mariellebeusch/webpro-and-friends/wiki/Weitere-coole-Dinge)<br>
