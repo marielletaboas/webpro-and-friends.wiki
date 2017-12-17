@@ -1,5 +1,6 @@
 ## Github dark
-Für all diejenigen, die sich gerne in dunklen Oberflächen verlieren. Es gibt Github auch in Developer-Schwarz als Chrome-Extention: 
+Für all diejenigen, die sich gerne in dunklen Oberflächen verlieren. Es gibt Github auch in Developer-Schwarz:
+<a href="https://github.com/StylishThemes/GitHub-Dark">Github Dark</a>
 
 
 ## Octodex
