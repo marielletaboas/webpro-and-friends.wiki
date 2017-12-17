@@ -25,7 +25,7 @@ Polygrafin, Absolventin Web Frontend Developer – <a target="_blank" href="http
 – [#6 Bilder einfügen](https://github.com/mariellebeusch/webpro-and-friends/wiki/%236-Bilder-einf%C3%BCgen) <br>
 – [#7 Code verlinken](https://github.com/mariellebeusch/webpro-and-friends/wiki/%237-Code-verlinken) <br>
 – [#8 Listen innerhalb Projekten](https://github.com/mariellebeusch/webpro-and-friends/wiki/%238-Listen-innerhalb-Projekten) <br>
-– #9 Github Topics (Tags) <br>
+– [#9 Github Topics](https://github.com/mariellebeusch/webpro-and-friends/wiki/%2310-Github-Topics-(tags)) (Tags) <br>
 – #10 Kommentare verlinken <br>
 – #11 Github wiki <br>
 – #12 Github pages <br>
