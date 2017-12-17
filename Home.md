@@ -19,7 +19,7 @@ Polygrafin, Absolventin Web Frontend Developer – <a target="_blank" href="http
 ## Themen des Talks<br>
 – [#1 Git URL Shortener](https://github.com/mariellebeusch/webpro-and-friends/wiki/%231-Github-URL-Shortener) <br>
 – [#2 Projekte verwalten](https://github.com/mariellebeusch/webpro-and-friends/wiki/%232-Projekte) <br>
-– #3 Code editieren <br>
+– [#3 Code editieren](https://github.com/mariellebeusch/webpro-and-friends/wiki/%233-Code-editieren) <br>
 – #4 Code formatieren <br>
 – #5 Issues mit «magic words» schliessen <br>
 – #6 Bilder einfügen <br>
