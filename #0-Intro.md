@@ -39,5 +39,5 @@ Polygrafin, Absolventin Web Frontend Developer <a target="_blank" href="http://w
 ...
 
 ## Quellen
-<a herf="https://hackernoon.com/12-cool-things-you-can-do-with-github-f3e0424cf2f0">12 cool things you can do with GitHub</a><br>
-<a herf="https://de.wikipedia.org/wiki/GitHub">Wikipedia «Github»</a><br>
+<a href="https://hackernoon.com/12-cool-things-you-can-do-with-github-f3e0424cf2f0">12 cool things you can do with GitHub</a><br>
+<a href="https://de.wikipedia.org/wiki/GitHub">Wikipedia «Github»</a><br>
