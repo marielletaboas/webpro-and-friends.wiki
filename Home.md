@@ -20,8 +20,8 @@ Polygrafin, Absolventin Web Frontend Developer – <a target="_blank" href="http
 – [#1 Git URL Shortener](https://github.com/mariellebeusch/webpro-and-friends/wiki/%231-Github-URL-Shortener) <br>
 – [#2 Projekte verwalten](https://github.com/mariellebeusch/webpro-and-friends/wiki/%232-Projekte) <br>
 – [#3 Code editieren](https://github.com/mariellebeusch/webpro-and-friends/wiki/%233-Code-editieren) <br>
-– #4 Code formatieren <br>
-– #5 Issues mit «magic words» schliessen <br>
+– [#4 Code formatieren](https://github.com/mariellebeusch/webpro-and-friends/wiki/%234-Code-formatieren) <br>
+– [#5 Issues mit «magic words» schliessen](https://github.com/mariellebeusch/webpro-and-friends/wiki/%235-Issues-mit-%C2%ABmagic-words%C2%BB-schliessen) <br>
 – #6 Bilder einfügen <br>
 – #7 Code verlinken <br>
 – #8 Listen innerhalb Projekten <br>
