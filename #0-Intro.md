@@ -11,10 +11,10 @@ Basierend auf dem nützlichen öffentlichen Blog-Beitrag von <a target="_blank" 
 
 ## Talkmeisterinnen
 <strong>Stefanie Jegen</strong><br>
-Kundenservice/Projektleiterin, Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch">Web Professionals</a><br>
+Kundenservice/Projektleiterin, Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch"> – Web Professionals</a><br>
 <br>
 <strong>Marielle Beusch</strong><br>
-Polygrafin, Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch">Web Professionals</a>
+Polygrafin, Absolventin Web Frontend Developer <a target="_blank" href="http://www.web-professionals.ch"> – Web Professionals</a>
 
 ## Themen des Talks<br>
 – [#1 Git URL Shortener](https://github.com/mariellebeusch/webpro-and-friends/wiki/Github-URL-Shortener) <br>
