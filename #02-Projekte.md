@@ -1,1 +1,3 @@
 Um To-do-Listen für die Erstellung einzelner Projekte zu bearbeiten war uns unter anderem vorallem Trello bekannt. Dass Github das gleiche Prinzip eingebaut hat, bietet sich als praktische Möglichkeit die Projekte sauber mitzuführen und da die Verwaltung in das ganze Repository integriert ist, hat man sogar die Möglichkeit issues miteinzubeziehen und sich eine Art Workflow zu erstellen. Es ist ein grosser Vorteil, wenn du deine Task-Definition im selben Repository wie den Code hast, der diese Aufgabe implementiert.
+
+![](https://github.com/mariellebeusch/webpro-and-friends/blob/master/assets/projekt-erstellen.gif)
