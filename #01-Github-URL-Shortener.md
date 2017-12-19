@@ -2,3 +2,5 @@ Heutzutage teilen Leute gerne Dinge von ihren Fotos, Status und Neuigkeiten in T
 
 Natürlich gibt es viele Optionen, um die URL wie Bit.ly und Goo.gl zu kürzen, aber warum nicht in Erwägung ziehen, Githubs eigene Einrichtung <a target="_blank" href="http://git.io">git.io</a>
  zu benutzen? Git.io wird die URL deines Github-Repositorys verkürzen. Es gibt auch die Befehlszeilenschnittstelle für Git.io, um die URL über Terminal mit dem Befehl ```gitio``` zu verkürzen.
+
+![](assets/giturlshorterner.gif)
