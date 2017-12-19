@@ -1,1 +1,3 @@
 Möchte man sein Repository öffentlich breiter streuen und für die Suche themenbasierte Verbindungen zwischen Github-Repositories erstellen, kann man die Möglichkeit der Github Topics verwenden. So können die Projekte nach Typ, Technologie und mehr untersucht werden. Die Topics können auf dem Hauptverzeichnis oben unter «Manage topics» eingefügt werden.
+
+![](https://github.com/mariellebeusch/webpro-and-friends/blob/master/assets/topics.gif)
